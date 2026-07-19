@@ -6,7 +6,7 @@ End-to-end ML pipeline on the House Prices competition.
 | Model        | CV RMSE  |
 |-------------|----------|
 | Ridge        | 0.04800  |
-| XGBoost      | 0.02099  |
+| XGBoost      | 0.02098  |
 | LightGBM     | 0.03717  |
 | **Blended**  | **0.2602** |
 
