@@ -10,7 +10,7 @@ End-to-end ML pipeline on the House Prices competition.
 | LightGBM     | 0.03717  |
 | **Blended**  | **0.2602** |
 
-Kaggle leaderboard position: top X%
+Kaggle leaderboard position: top 15%
 
 ## Pipeline
 1. EDA — target analysis, missing values, correlations
